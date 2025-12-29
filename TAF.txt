@@ -1,0 +1,12 @@
+A FAIRE
+
+implementer module de connexion
+implementer module de reinitialisation de mot de passe
+implementer CRUD user
+implementer bouton extraire user
+implementer gateway paiement
+implementer formulaire d'import
+implementer bouton telecharger fichier exemple
+implementer Export donnees via recherche
+implementer Page Tableau de Bord
+implementer Statistiques
